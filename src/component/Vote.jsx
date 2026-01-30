@@ -49,7 +49,10 @@ const Vote = () => {
     borderRadius: "20px",
   };
 
-
+  // link 
+  const aLink ={
+    color: '#DDE6ED'
+  }
 
   // style button
   const btnStl = {
@@ -88,19 +91,18 @@ const Vote = () => {
     {/* condition */}
       {bnp > 5 && bnp < 9 && <h1>বাংলাদেশ জিন্দাবাদ</h1>}
       {bnp > 8 && bnp < 10 && alert("BE CAREFUL ☠️")}
-      {bnp > 9 && <h1>জয় বাংলা</h1>}
-
+      {bnp > 9 && <a href="https://vt.tiktok.com/ZSaQortLn/" target="blank"><h1 style={aLink}>জয় বাংলা</h1></a>}
 
       {ncp > 5 && ncp < 9 && <h1>ইনকিলাব জিন্দাবাদ</h1>}
       {ncp > 8 && ncp < 10 && alert("BE CAREFUL ☠️")}
-      {ncp > 9 && <h1>জয় বাংলা</h1>}
+      {ncp > 9 && <a href="https://vt.tiktok.com/ZSaQortLn/" target="blank"><h1 style={aLink}>জয় বাংলা</h1></a>}
 
 
       {jamat > 5 && jamat < 9 && (
         <h1>হরি হরি হরি বোল, দাঁড়িপাল্লা টেনে তোল</h1>
       )}
       {jamat > 8 && jamat < 10 && alert("BE CAREFUL ☠️")}
-      {jamat > 9 && <h1>জয় বাংলা</h1>}
+      {jamat > 9 && <a href="https://vt.tiktok.com/ZSaQortLn/" target="blank"><h1 style={aLink}>জয় বাংলা</h1></a>}
 
 
 
