@@ -1,10 +1,17 @@
 import { useState } from "react";
 
 const Vote = () => {
+
+
+  // useState
   const [vote, setvote] = useState(0);
   const [bnp, setbnp] = useState(0);
   const [ncp, setncp] = useState(0);
   const [jamat, setjamat] = useState(0);
+
+
+
+
   // eventhandler
   const voteBnp = () => {
     const countBnp = bnp + 1;
@@ -12,6 +19,8 @@ const Vote = () => {
     setbnp(countBnp);
     setvote(total);
   };
+
+
   const voteNcp = () => {
     const countNcp = ncp + 1;
     const total = vote + 1;
@@ -19,12 +28,15 @@ const Vote = () => {
     setvote(total);
   };
 
+
   const voteJamat = () => {
     const countJamat = jamat + 1;
     const total = vote + 1;
     setjamat(countJamat);
     setvote(total);
   };
+
+
 
   // Style
   const styleGround = {
@@ -37,6 +49,8 @@ const Vote = () => {
     borderRadius: "20px",
   };
 
+
+
   // style button
   const btnStl = {
     display: "flex",
@@ -44,35 +58,73 @@ const Vote = () => {
     gap: "15px",
     marginBottom: "20px",
   };
+
+
+
+
+  // img
   const elec = {
     width: "150px",
     height: "100px",
     marginTop: "5px",
   };
+
+
+
+
+  // copyright
+  const copyrig = {
+   borderTop: '1px solid #00ffffab',
+   opacity: '0.6'
+  }
+
   return (
     <div style={styleGround}>
+
+      {/* img */}
       <img style={elec} src="./src/assets/election.png" alt=""></img>
+
+
+    {/* condition */}
       {bnp > 5 && bnp < 9 && <h1>বাংলাদেশ জিন্দাবাদ</h1>}
       {bnp > 8 && bnp < 10 && alert("BE CAREFUL ☠️")}
       {bnp > 9 && <h1>জয় বাংলা</h1>}
+
+
       {ncp > 5 && ncp < 9 && <h1>ইনকিলাব জিন্দাবাদ</h1>}
       {ncp > 8 && ncp < 10 && alert("BE CAREFUL ☠️")}
       {ncp > 9 && <h1>জয় বাংলা</h1>}
+
+
       {jamat > 5 && jamat < 9 && (
         <h1>হরি হরি হরি বোল, দাঁড়িপাল্লা টেনে তোল</h1>
       )}
       {jamat > 8 && jamat < 10 && alert("BE CAREFUL ☠️")}
       {jamat > 9 && <h1>জয় বাংলা</h1>}
+
+
+
+      {/* First Name */}
       <h1>Election of Bangladesh 2026</h1>
       <h2>BNP 🌾: {bnp}</h2>
       <h2>NCP 🪷 :{ncp}</h2>
       <h2>JAMAAT ⚖️ : {jamat}</h2>
       <h4>Total Votes : {vote}</h4>
+
+   
+      {/* second button */}
       <div style={btnStl}>
         <button onClick={voteBnp}>BNP</button>
         <button onClick={voteNcp}>NCP</button>
         <button onClick={voteJamat}>JAMAAT</button>
       </div>
+
+
+      {/* copyright */}
+      <div style={copyrig}>
+        <p>Copyright © 2026 - All right reserved by Plabon</p>
+      </div>
+
     </div>
   );
 };
